@@ -53,37 +53,35 @@ Folder 45: "The Nature of Emotion" (reprint),	1933
 Folder 46: "New Light on Laughter" (reprint)  
 Folder 47: "A Note on Suggestion" (reprint),	1920  
 
-**Box 5,** 
-Folder 48: Notes on his terminal illness (handwritten and typescript), circa	1938
-Folder 49: "Of the Words Character and Personality" (handwritten	and typescript)
-Folder 50: "Parapsychology" (handwritten)
-Folder 51: "Pareto as a Psychologist" (reprint),	October 1935
-Folder 52: "Philosophy and the Social Sciences" (typescript)
-Folder 53:"The Philosophy of J.S. Haldane" (reprint),	October 1936
-Folder 54: "Psychical Research as a University Study" (typescript)
-Folder 55: "Psychoanalysis and Social Psychology" (typescript)
-Folder 56: "Recent Tendencies of German Psychology" (handwritten)
-Folder 57: "Relations Between Dissociation and Repression" (typescript)
-Folder 58: "Religion and the Sciences of Life" (reprint),	1932
-Folder 59: "The 'Reverse Picture' in Telepathy" (typescript)
-Folder 60: "Review of Max Eastman's Enjoyment of Laughter" (typescript)
-Folder 61: "The Rival Schools of Psychology" (typescript)
-Folder 62: "The Role of Experiment in Psychology" (handwritten)
-Folder 63: "Scope and Method of Social Psychology" (handwritten)
-Folder 64: "Should All Taboos Be Abolished?" (typescript)
-Folder 65: "Some New Observations in Support of Thomas Young's Theory .	. ." (reprint)
-Folder 66: "A Theory of Muscular Contraction" (reprint)
+**Box 5,**   
+Folder 48: Notes on his terminal illness (handwritten and typescript), circa	1938  
+Folder 49: "Of the Words Character and Personality" (handwritten	and typescript)  
+Folder 50: "Parapsychology" (handwritten)  
+Folder 51: "Pareto as a Psychologist" (reprint),	October 1935  
+Folder 52: "Philosophy and the Social Sciences" (typescript)  
+Folder 53:"The Philosophy of J.S. Haldane" (reprint),	October 1936  
+Folder 54: "Psychical Research as a University Study" (typescript)  
+Folder 55: "Psychoanalysis and Social Psychology" (typescript)  
+Folder 56: "Recent Tendencies of German Psychology" (handwritten)  
+Folder 57: "Relations Between Dissociation and Repression" (typescript)  
+Folder 58: "Religion and the Sciences of Life" (reprint),	1932  
+Folder 59: "The 'Reverse Picture' in Telepathy" (typescript)  
+Folder 60: "Review of Max Eastman's Enjoyment of Laughter" (typescript)  
+Folder 61: "The Rival Schools of Psychology" (typescript)  
+Folder 62: "The Role of Experiment in Psychology" (handwritten)  
+Folder 63: "Scope and Method of Social Psychology" (handwritten)  
+Folder 64: "Should All Taboos Be Abolished?" (typescript)  
+Folder 65: "Some New Observations in Support of Thomas Young's Theory .	. ." (reprint)  
+Folder 66: "A Theory of Muscular Contraction" (reprint)  
 
-**Box 6**, 
-Folder 67-71: Unidentified manuscripts (5 folders)
+**Box 6**,   
+Folder 67-71: Unidentified manuscripts (5 folders)  
 Folder 72-74: Notebooks (3 folders)
 
 **Box 7**, 
 Folder 75: Bibliographies,	1939-1943
 Folder 76: Publisher Information,	1932, undated
 Folder 77: Reviews of McDougall's publications
-
-### Research
 
 **Duke University Experiments**
 
