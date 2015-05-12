@@ -26,11 +26,11 @@ Folders 9-17: 1936-1938
 **Box 3: Writings**  
 Folder 18: "Anthropology and History" (typescript) --> printed copy [here](http://babel.hathitrust.org/cgi/pt?id=uc1.b4831589;view=1up;seq=5)  
 Folder 19-23: "The British in the Far East" (typescript);   
-"The Conduct of Life" (handwritten)    ---> book published in 1944
+"The Conduct of Life" (handwritten)    ---> book published in 1944  
 Folder 24:Envelope with notes  
 Folder 25:"Cutaneous Sensations" (reprint)  
 Folder 26:"Duke University Institute for Child Study" (typescript)  
-Folder 27:"The Energies of Men" (second revision),	1932  
+Folder 27:"The Energies of Men" (second revision),	1932  ---> book published 1933   
 Folder 28:"Family Allowances, Birth Control, and Eugenics" (handwritten and typescript)  
 Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938  
 Folder 30: Notes on "The Group Mind" (typescript)  
