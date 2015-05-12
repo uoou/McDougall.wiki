@@ -18,14 +18,8 @@ The research materials contains a number of notebooks kept by McDougall as he co
 The teaching materials are mainly from the 1930s and relate to Duke University. The clippings and tribute materials provide information on McDougall's influence on his contemporaries, as well as his legacy.
 
 ### Box 1: Correspondence
-Folder 1: 1920-1930
-Folder 2: July 1931-October 1933 
-Folder 3: November 1933-December 1933
-Folder 4: January 1934-September 1934
-Folder 5: October 1934-November 15, 1934
-Folder 6: November 16, 1934-December 1934
-Folder 7: January 1935-September 1935
-Folder 8: October 1935-December 1935
+**Folder 1: 1920-1930**  
+Folders 2-8: 1931-1935
 
 ### Box 2, 
 Folder 9:January 1936-May 1936
