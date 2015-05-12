@@ -1,6 +1,6 @@
 ## [The McDougall archive](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en) is housed at Duke Univesity, NC.
 
-## Collection Overveiw
+### Collection Overveiw
 The William McDougall Papers date from 1892 to 1982, and contain McDougall's own papers as	well as those of his family and other researchers. The collection includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. McDougall's notes from his Lamarckian	experiments on rats can also be found here, as can photograph albums from his anthropological	travels in the late 1890s.
 
 
@@ -35,25 +35,25 @@ Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938
 Folder 30: Notes on "The Group Mind" (typescript)  
 Folder 31: "Health and Continual Youth" (handwritten and	typescript)
 
-### Box 4, 
-Folder 32: "Health and Continual Youth" (handwritten)
-Folder 33: "Health and Continual Youth" (handwritten)
-Folder 34: "How Sambo Was Trained" (typescript)
-Folder 35: "Japan or America--an open letter to H.I.M. the Emperor of	Japan" (handwritten)
-Folder 36: "The 'Margery Mediumship'" (reprint),	1925
-Folder 37: "Mechanism and Purpose" (handwritten)
-Folder 38: "Mechanism, Purpose, and the New Freedom" (typescript)
-Folder 39: "Mechanism, Purpose, and the New Freedom" (reprint),	1934
-Folder 40:"Mental Evolution" (typescript)
-Folder 41: "Modern Materialism" (typescript)
-Folder 42: "Modern Materialism" (typescript)
-Folder 43: Notes to "Modern Materialism" (typescript)
-Folder 44: "The Nature of Emotion" (typescript)
-Folder 45: "The Nature of Emotion" (reprint),	1933
-Folder 46: "New Light on Laughter" (reprint)
-Folder 47: "A Note on Suggestion" (reprint),	1920
+**Box 4,** 
+Folder 32: "Health and Continual Youth" (handwritten)  
+Folder 33: "Health and Continual Youth" (handwritten)  
+Folder 34: "How Sambo Was Trained" (typescript)  
+Folder 35: "Japan or America--an open letter to H.I.M. the Emperor of	Japan" (handwritten)  
+Folder 36: "The 'Margery Mediumship'" (reprint),	1925  
+Folder 37: "Mechanism and Purpose" (handwritten)  
+Folder 38: "Mechanism, Purpose, and the New Freedom" (typescript)  
+Folder 39: "Mechanism, Purpose, and the New Freedom" (reprint),	1934  
+Folder 40:"Mental Evolution" (typescript)  
+Folder 41: "Modern Materialism" (typescript)  
+Folder 42: "Modern Materialism" (typescript)  
+Folder 43: Notes to "Modern Materialism" (typescript)  
+Folder 44: "The Nature of Emotion" (typescript)  
+Folder 45: "The Nature of Emotion" (reprint),	1933  
+Folder 46: "New Light on Laughter" (reprint)  
+Folder 47: "A Note on Suggestion" (reprint),	1920  
 
-### Box 5, 
+**Box 5,** 
 Folder 48: Notes on his terminal illness (handwritten and typescript), circa	1938
 Folder 49: "Of the Words Character and Personality" (handwritten	and typescript)
 Folder 50: "Parapsychology" (handwritten)
@@ -74,18 +74,18 @@ Folder 64: "Should All Taboos Be Abolished?" (typescript)
 Folder 65: "Some New Observations in Support of Thomas Young's Theory .	. ." (reprint)
 Folder 66: "A Theory of Muscular Contraction" (reprint)
 
-### Box 6, 
+**Box 6**, 
 Folder 67-71: Unidentified manuscripts (5 folders)
 Folder 72-74: Notebooks (3 folders)
 
-### Box 7, 
+**Box 7**, 
 Folder 75: Bibliographies,	1939-1943
 Folder 76: Publisher Information,	1932, undated
 Folder 77: Reviews of McDougall's publications
 
-## Research
+### Research
 
-### Duke University Experiments
+**Duke University Experiments**
 
 These experiments were McDougall's Lamarckian research with rats.
 
@@ -95,13 +95,13 @@ Folder 80: Volume III,	February 1932-February 1933
 Folder 81: Volume IV,	circa January 1934
 Folder 82: Volume V,	circa November 1935
 
-### Box 8, 
+**Box 8, **
 Folder 83: Unnumbered Volume,	1936
 Folder 84: Correspondence,	1937-1938
 Folder 85: F. Kenneth Girdlestone notebook on parapsychology,	circa 1916
 
 
-## Notebooks
+**Notebooks**
 Folder 86: circa 1924
 Folder 87: September 1927-September 1928
 Folder 88: Undated
@@ -111,21 +111,21 @@ Photo Album,	circa 1892-1900--Located in	Oversized Materials, Box 15
 
 Photo Album,	"Sarawak" ,	circa 1900--Located in	Oversized Materials, Box 15
 
-## Teaching
+**Teaching**
 
 Folder 90: Class Notes and Syllabus for Social Psychology, undated
 
-## Other Researchers,	1919-1982
+**Other Researchers,	1919-1982**
 
 Folder 159: Lewis F. Richardson:	Mathematical Psychology of War,	1919
 
 
-## Access Restrictions: 
+### Access Restrictions: 
 Researchers must register and agree to copyright and privacy laws before using this collection. No restrictions.
 
-## Use Restrictions: 
+### Use Restrictions: 
 Copyright for Official University records is held by Duke University; all other copyright is retained by the authors of items in these papers, or their descendants, as stipulated by United States copyright law.
 
-## Preferred Citation: 
+### Preferred Citation: 
 [Identification of item], William McDougall Papers, University Archives, Duke University.
 Source of Acquisition: The William McDougall Papers was received by the University Archives as a gift in 1949 (A48-589), 1950 (A48-789), 1956 (A48-2339), 1967 (A67-80, A67-326), 1979 (A79-32), 1980 (A80-61, A80-80), 1985 (A85-76), 1986 (A86-31), 1990 (A90-53), and 1991 (A91-122).
