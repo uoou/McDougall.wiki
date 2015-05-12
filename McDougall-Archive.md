@@ -7,7 +7,8 @@ Of particular note is his **correspondence** with other scholars in the fields o
 
 McDougall's notes from his Lamarckian	experiments on rats can also be found here, as **can photograph albums from his anthropological	travels in the late 1890s**. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
 
-## Detailed description of the collection [Note: I have deleted *some* of the more obviously irrelevant material]
+## Detailed description of the collection 
+Note: I have deleted *some* of the more obviously irrelevant material
 
 ## Professional,	1892-1978
 
@@ -106,7 +107,7 @@ Folder 77: Reviews of McDougall's publications
 
 ## Research
 
-Duke University Experiments
+### Duke University Experiments
 
 These experiments were McDougall's Lamarckian research with rats.
 
@@ -123,7 +124,6 @@ Folder 85: F. Kenneth Girdlestone notebook on parapsychology,	circa 1916
 
 
 ## Notebooks
-
 Folder 86: circa 1924
 Folder 87: September 1927-September 1928
 Folder 88: Undated
@@ -137,283 +137,10 @@ Photo Album,	"Sarawak" ,	circa 1900--Located in	Oversized Materials, Box 15
 
 Folder 90: Class Notes and Syllabus for Social Psychology, undated
 
-## Psychology Department
+## Other Researchers,	1919-1982
 
-The Psychology Department subseries refers to the Duke University Department of	Psychology.
+Folder 159: Lewis F. Richardson:	Mathematical Psychology of War,	1919
 
-Folder 91
-
-1934-1935
-Folder 92
-
-1935-1936
-Folder 93
-
-Budget,	1932-1935
-Folder 94
-
-Ph.D. Candidates,	circa 1932-1933
-Box 9, Folder 95
-
-Ph.D. Examinations, undated
-Folder 96
-
-Ph.D. Preliminaries	circa 1934
-Folder 97
-
-Ph.D. Research Proposals, undated
-
-Student Papers
-
-Folder 98
-
-A-D
-Folder 99
-
-E-F
-Folder 100
-
-H-P
-Folder 101
-
-P
-Folder 102
-
-Unidentified notes, undated
-
-Clippings
-
-Folder 103
-
-About McDougall's career,	1925-1937
-Box 10, Folder 104-105
-
-Collected by McDougall,	circa 1930-1938
-Folder 106
-
-Obituaries of McDougall,	1938
-Folder 107
-
-Tributes to McDougall,	1938-1978
-
-## Family,	1901-1978
-
-The Family series contains correspondence, notebooks, photographs, clippings,	writings, research and education materials, diaries, drawings, and other materials. The family kept	notebooks in which observations on the children's development were recorded, and included in this	series is a notebook for each child except for Kenneth. A significant number of family photographs	are also included in this series, and have been sorted according to subject.
-
-A major portion of the series is devoted to materials belonging to two of the	McDougall children, Kenneth and Angus. Kenneth continued working on his father's Lamarckian experiments after William McDougall's death in 1938, and his research notebooks are included. Also	included in his papers are his armed forces documents, correspondence with his mother during his	service in World War II, and diaries kept in the late 1930s. In the Angus McDougall subseries,	copies of drawings of Perkins Library, made in 1969, are included, along with correspondence and	writings.
-
-Folder 108
-
-Clippings,	circa 1964-1966
-
-Correspondence
-
-Folder 109
-
-1920-1925
-Folder 110
-
-1930-1944
-Folder 111
-
-Condolence,	1938-1939
-Folder 112
-
-Funeral Announcements and Programs,	circa 1938-1978
-
-Notebooks
-
-Folder 113
-
-Angus McDougall,	circa 1906-1914
-Box 11, Folder 114
-
-Duncan McDougall,	circa 1906-1917
-Folder 115
-
-Janet McDougall,	circa 1912-1914
-Folder 116
-
-Leslie McDougall,	circa 1901
-Folder 117
-
-Pedigree (Genealogy), undated
-
-Photographs
-
-Folder 118
-
-William McDougall
-Folder 119
-
-Anne (Mrs. William) McDougall
-Folder 120-121
-
-Children of William and Anne McDougall
-Box 12, Folder 122
-
-Other People
-Folder 123
-
-Sculptures by Angus McDougall
-Folder 124
-
-Wellwick House (McDougall home in England),	1961
-
-Kenneth McDougall
-
-Folder 125
-
-Armed Forces Materials,	1943-1944
-Folder 126
-
-Biographical Profile, undated
-
-Correspondence
-
-Folder 127
-
-1939-1941
-Folder 128
-
-1942
-Folder 129
-
-1943
-Folder 130
-
-1944
-Folder 131
-
-Diary - Lunga Island,	1937
-Folder 132
-
-Diary - Appalachian Trail,	1939
-
-Education
-
-Folder 133
-
-Diplomas and Certificates,	1942
-Folder 134
-
-Invertebrates,	1938-1941, undated
-Box 13, Folder 135
-
-Invertebrates, undated
-Folder 136
-
-Surgery II Notebook, undated
-Folder 137
-
-Zoology,	1939-1940
-Folder 138
-
-Zoology,	1941-1942
-
-Lamarckian Experiments notebooks--Located in	Oversized Materials, Box 16
-
-
-1938-1940
-
-November 1940
-
-Undated
-Folder 139
-
-Research Notes, undated
-Folder 140
-
-Writings,	1941, undated
-Folder 141
-
-Writings - Poems, undated
-
-Angus McDougall
-
-Folder 142
-
-Correspondence,	1966-1967
-Folder 143
-
-Drawings,	1969
-Folder 144
-
-Writings - Published Poetry,	1971-1975
-Folder 145
-
-Writings, undated
-
-Other Researchers,	1919-1982
-
-The Other Researchers series contains writings and correspondence written by other	researchers about McDougall or about McDougall's influence on psychology. These materials were not	directly related to or owned by McDougall; most were generated after his death. The series is	arranged in alphabetical order by researcher name.
-
-Box 14, Folder 146
-
-Bhupendra Chandra Kar:	The Psychology of Prof. William McDougall with its Bearing on	Education (dissertation), undated
-
-Harold McCurdy
-
-
-Correspondence
-
-Folder 147
-
-Bevan,	1977
-Folder 148
-
-Boden,	1972-1973
-Folder 149
-
-Geinitz,	1981-1982
-Folder 150
-
-Jones,	1977-1980
-Folder 151
-
-Kastenbaum,	1967
-Folder 152
-
-Krantz,	1967
-Folder 153
-
-Leary,	1981
-Folder 154
-
-Lubek,	1981
-Folder 155
-
-McGraw-Hill,	1969-1975
-Folder 156
-
-Newbold and related,	1978-1980
-Folder 157
-
-Rhine,	1971
-Folder 158
-
-Paper,	1971
-Folder 159
-
-Lewis F. Richardson:	Mathematical Psychology of War,	1919
-
-Oversize Materials
-
-Box 15
-
-Photo Album,	circa 1892-1900
-
-Photo Album,	"Sarawak" ,	circa 1900
-Box 16
-
-Lamarckian Experiments notebooks
-
-
-1938-1940
-
-November 1940
-
-Undated
 
 ## Access Restrictions: 
 Researchers must register and agree to copyright and privacy laws before using this collection. No restrictions.
