@@ -7,8 +7,6 @@ The William McDougall Papers date from 1892 to 1982, and contain McDougall's own
 ## Detailed description of the collection 
 Note: I have deleted *some* of the more obviously irrelevant material
 
-## Professional,	1892-1978
-
 Most of the materials date from the late 1920s to the late 1930s, the time of McDougall's tenure at Duke University. **The correspondence is arranged chronologically**, and includes correspondence with a number of important psychologists and social sciences researchers. A **card file of correspondents and subjects** has been made, and is available at the Duke University Archives.
 
 Also in the collection are many articles written by McDougall. Many are handwritten or	typescript, and may be drafts of later articles. These are arranged according to title, and are followed by a number of unidentified articles and manuscripts. Also included are bibliographies of McDougall's work.
