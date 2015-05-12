@@ -19,11 +19,11 @@ Note: I have deleted *some* of the more obviously irrelevant material
 **Folder 1: 1920-1930**  
 Folders 2-8: 1931-1935
 
-**Box 2: Correspondence**
+**Box 2: Correspondence**  
 Folders 9-17: 1936-1938
 
 
-**Box 3: Writings**
+**Box 3: Writings**  
 Folder 18: "Anthropology and History" (typescript)  
 Folder 19-23: "The British in the Far East" (typescript); "The Conduct of Life" (handwritten)  
 Folder 24:Envelope with notes  
