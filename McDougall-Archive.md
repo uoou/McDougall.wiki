@@ -1,24 +1,21 @@
 ## [The McDougall archive](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en) is housed at Duke Univesity, NC.
 
 ## Collection Overveiw
-The William McDougall Papers date from 1892 to 1982, and contain McDougall's own papers as	well as those of his family and other researchers. The collection is organized into three series.	The first series,	Professional, includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. 
+The William McDougall Papers date from 1892 to 1982, and contain McDougall's own papers as	well as those of his family and other researchers. The collection includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. McDougall's notes from his Lamarckian	experiments on rats can also be found here, as **can photograph albums from his anthropological	travels in the late 1890s**.
 
-Of particular note is his **correspondence** with other scholars in the fields of psychology and the social sciences. **A card file which indexes** these correspondents is available with the collection. 
-
-McDougall's notes from his Lamarckian	experiments on rats can also be found here, as **can photograph albums from his anthropological	travels in the late 1890s**. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
 
 ## Detailed description of the collection 
 Note: I have deleted *some* of the more obviously irrelevant material
 
 ## Professional,	1892-1978
 
-The Professional series includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. The correspondence is arranged	chronologically, and includes correspondence with a number of important psychologists and social	sciences researchers. A card file of correspondents and subjects has been made, and is available at	the Duke University Archives.
+Most of the materials date from the late 1920s to the late 1930s, the time of McDougall's tenure at Duke University. **The correspondence is arranged chronologically**, and includes correspondence with a number of important psychologists and social sciences researchers. A **card file of correspondents and subjects** has been made, and is available at the Duke University Archives.
 
-Also in the collection are many articles written by McDougall. Many are handwritten or	typescript, and may be drafts of later articles. These are arranged according to title, and are	followed by a number of unidentified articles and manuscripts. Also included are bibliographies of	McDougall's work.
+Also in the collection are many articles written by McDougall. Many are handwritten or	typescript, and may be drafts of later articles. These are arranged according to title, and are followed by a number of unidentified articles and manuscripts. Also included are bibliographies of McDougall's work.
 
-The research materials contains a number of notebooks kept by McDougall as he	conducted Lamarckian experiments on rats at Duke University. Two photograph albums date from	McDougall's early anthropological work with southeast Asian and Pacific island peoples. The Sarawak	album in particular offers a unique glimpse at early 20th century life on several Pacific	islands.
+The research materials contains a number of notebooks kept by McDougall as he conducted Lamarckian experiments on rats at Duke University. Two **photograph albums date from McDougall's early anthropological work** with southeast Asian and Pacific island peoples. The Sarawak album in particular offers a unique glimpse at early 20th century life on several Pacific	islands.
 
-The teaching materials are mainly from the 1930s and relate to Duke University. The	clippings and tribute materials provide information on McDougall's influence on his contemporaries,	as well as his legacy.
+The teaching materials are mainly from the 1930s and relate to Duke University. The clippings and tribute materials provide information on McDougall's influence on his contemporaries, as well as his legacy.
 
 ### Box 1: Correspondence
 Folder 1: 1920-1930
