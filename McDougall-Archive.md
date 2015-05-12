@@ -16,7 +16,7 @@ The teaching materials are mainly from the 1930s and relate to Duke University. 
 Note: I have deleted *some* of the more obviously irrelevant material
 
 **Box 1: Correspondence**  
-**Folder 1: 1920-1930**  
+Folder 1: 1920-1930 ---> **of interest**  
 Folders 2-8: 1931-1935
 
 **Box 2: Correspondence**  
