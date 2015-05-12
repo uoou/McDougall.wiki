@@ -7,9 +7,9 @@ Of particular note is his **correspondence** with other scholars in the fields o
 
 McDougall's notes from his Lamarckian	experiments on rats can also be found here, as **can photograph albums from his anthropological	travels in the late 1890s**. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
 
-## Detailed description of the collection
+## Detailed description of the collection [Note: I have deleted *some* of the more obviously irrelevant material]
 
-### Professional,	1892-1978
+## Professional,	1892-1978
 
 The Professional series includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. The correspondence is arranged	chronologically, and includes correspondence with a number of important psychologists and social	sciences researchers. A card file of correspondents and subjects has been made, and is available at	the Duke University Archives.
 
@@ -19,287 +19,125 @@ The research materials contains a number of notebooks kept by McDougall as he	co
 
 The teaching materials are mainly from the 1930s and relate to Duke University. The	clippings and tribute materials provide information on McDougall's influence on his contemporaries,	as well as his legacy.
 
-Box 1: Correspondence
-
-Folder 1
-
-1920-1930
-Folder 2
-
-July 1931-October 1933
-Folder 3
-
-November 1933-December 1933
-Folder 4
-
-January 1934-September 1934
-Folder 5
-
-October 1934-November 15, 1934
-Folder 6
-
-November 16, 1934-December 1934
-Folder 7
-
-January 1935-September 1935
-Folder 8
-
-October 1935-December 1935
-Box 2, Folder 9
-
-January 1936-May 1936
-Folder 10
-
-July 1936-October 1936
-Folder 11
-
-November 1936-December 1936
-Folder 12
-
-January 1937
-Folder 13
-
-February 1937-March 1937
-Folder 14
-
-August 1937-November 1937
-Folder 15
-
-December 1937-January 1938
-Folder 16
-
-February 1938-June 1938
-Folder 17
-
-July 1938-November 1938, undated
-Box 3
-
-Writings
-
-Folder 18
-
-"Anthropology and History" (typescript)
-Folder 19
-
-"The British in the Far East" (typescript)
-
-"The Conduct of Life" (handwritten)
-
-Folder 20
-
-Pages 1-150
-Folder 21
-
-Pages 151-300
-Folder 22
-
-Pages 301-460
-Folder 23
-
-Appendix
-Folder 24
-
-Envelope with notes
-Folder 25
-
-"Cutaneous Sensations" (reprint)
-Folder 26
-
-"Duke University Institute for Child Study" (typescript)
-Folder 27
-
-"The Energies of Men" (second revision),	1932
-Folder 28
-
-"Family Allowances, Birth Control, and Eugenics" (handwritten and typescript)
-Folder 29
-
-"Fourth Report on a Lamarckian Experiment" (reprint),	January 1938
-Folder 30
-
-Notes on	"The Group Mind" (typescript)
-Folder 31
-
-"Health and Continual Youth" (handwritten and	typescript)
-Box 4, Folder 32
-
-"Health and Continual Youth" (handwritten)
-Folder 33
-
-"Health and Continual Youth" (handwritten)
-Folder 34
-
-"How Sambo Was Trained" (typescript)
-Folder 35
-
-"Japan or America--an open letter to H.I.M. the Emperor of	Japan" (handwritten)
-Folder 36
-
-"The 'Margery Mediumship'" (reprint),	1925
-Folder 37
-
-"Mechanism and Purpose" (handwritten)
-Folder 38
-
-"Mechanism, Purpose, and the New Freedom" (typescript)
-Folder 39
-
-"Mechanism, Purpose, and the New Freedom" (reprint),	1934
-Folder 40
-
-"Mental Evolution" (typescript)
-Folder 41
-
-"Modern Materialism" (typescript)
-Folder 42
-
-"Modern Materialism" (typescript)
-Folder 43
-
-Notes to	"Modern Materialism" (typescript)
-Folder 44
-
-"The Nature of Emotion" (typescript)
-Folder 45
-
-"The Nature of Emotion" (reprint),	1933
-Folder 46
-
-"New Light on Laughter" (reprint)
-Folder 47
-
-"A Note on Suggestion" (reprint),	1920
-Box 5, Folder 48
-
-Notes on his terminal illness (handwritten and typescript), circa	1938
-Folder 49
-
-"Of the Words Character and Personality" (handwritten	and typescript)
-Folder 50
-
-"Parapsychology" (handwritten)
-Folder 51
-
-"Pareto as a Psychologist" (reprint),	October 1935
-Folder 52
-
-"Philosophy and the Social Sciences" (typescript)
-Folder 53
-
-"The Philosophy of J.S. Haldane" (reprint),	October 1936
-Folder 54
-
-"Psychical Research as a University Study" (typescript)
-Folder 55
-
-"Psychoanalysis and Social Psychology" (typescript)
-Folder 56
-
-"Recent Tendencies of German Psychology" (handwritten)
-Folder 57
-
-"Relations Between Dissociation and Repression" (typescript)
-Folder 58
-
-"Religion and the Sciences of Life" (reprint),	1932
-Folder 59
-
-"The 'Reverse Picture' in Telepathy" (typescript)
-Folder 60
-
-"Review of Max Eastman's Enjoyment of Laughter" (typescript)
-Folder 61
-
-"The Rival Schools of Psychology" (typescript)
-Folder 62
-
-"The Role of Experiment in Psychology" (handwritten)
-Folder 63
-
-"Scope and Method of Social Psychology" (handwritten)
-Folder 64
-
-"Should All Taboos Be Abolished?" (typescript)
-Folder 65
-
-"Some New Observations in Support of Thomas Young's Theory .	. ." (reprint)
-Folder 66
-
-"A Theory of Muscular Contraction" (reprint)
-Box 6, Folder 67-71
-
-Unidentified manuscripts (5 folders)
-Folder 72-74
-
-Notebooks (3 folders)
-Box 7, Folder 75
-
-Bibliographies,	1939-1943
-Folder 76
-
-Publisher Information,	1932, undated
-Folder 77
-
-Reviews of McDougall's publications
-
-Research
-
+### Box 1: Correspondence
+Folder 1: 1920-1930
+Folder 2: July 1931-October 1933 
+Folder 3: November 1933-December 1933
+Folder 4: January 1934-September 1934
+Folder 5: October 1934-November 15, 1934
+Folder 6: November 16, 1934-December 1934
+Folder 7: January 1935-September 1935
+Folder 8: October 1935-December 1935
+
+### Box 2, 
+Folder 9:January 1936-May 1936
+Folder 10:July 1936-October 1936
+Folder 11:November 1936-December 1936
+Folder 12:January 1937
+Folder 13:February 1937-March 1937
+Folder 14:August 1937-November 1937
+Folder 15:December 1937-January 1938
+Folder 16:February 1938-June 1938
+Folder 17:July 1938-November 1938, undated
+
+### Box 3: Writings
+Folder 18: "Anthropology and History" (typescript)
+Folder 19: "The British in the Far East" (typescript); "The Conduct of Life" (handwritten)
+Folder 20: Pages 1-150
+Folder 21:Pages 151-300
+Folder 22:Pages 301-460
+Folder 23:Appendix
+Folder 24:Envelope with notes
+Folder 25:"Cutaneous Sensations" (reprint)
+Folder 26:"Duke University Institute for Child Study" (typescript)
+Folder 27:"The Energies of Men" (second revision),	1932
+Folder 28:"Family Allowances, Birth Control, and Eugenics" (handwritten and typescript)
+Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938
+Folder 30: Notes on "The Group Mind" (typescript)
+Folder 31: "Health and Continual Youth" (handwritten and	typescript)
+
+### Box 4, 
+Folder 32: "Health and Continual Youth" (handwritten)
+Folder 33: "Health and Continual Youth" (handwritten)
+Folder 34: "How Sambo Was Trained" (typescript)
+Folder 35: "Japan or America--an open letter to H.I.M. the Emperor of	Japan" (handwritten)
+Folder 36: "The 'Margery Mediumship'" (reprint),	1925
+Folder 37: "Mechanism and Purpose" (handwritten)
+Folder 38: "Mechanism, Purpose, and the New Freedom" (typescript)
+Folder 39: "Mechanism, Purpose, and the New Freedom" (reprint),	1934
+Folder 40:"Mental Evolution" (typescript)
+Folder 41: "Modern Materialism" (typescript)
+Folder 42: "Modern Materialism" (typescript)
+Folder 43: Notes to "Modern Materialism" (typescript)
+Folder 44: "The Nature of Emotion" (typescript)
+Folder 45: "The Nature of Emotion" (reprint),	1933
+Folder 46: "New Light on Laughter" (reprint)
+Folder 47: "A Note on Suggestion" (reprint),	1920
+
+### Box 5, 
+Folder 48: Notes on his terminal illness (handwritten and typescript), circa	1938
+Folder 49: "Of the Words Character and Personality" (handwritten	and typescript)
+Folder 50: "Parapsychology" (handwritten)
+Folder 51: "Pareto as a Psychologist" (reprint),	October 1935
+Folder 52: "Philosophy and the Social Sciences" (typescript)
+Folder 53:"The Philosophy of J.S. Haldane" (reprint),	October 1936
+Folder 54: "Psychical Research as a University Study" (typescript)
+Folder 55: "Psychoanalysis and Social Psychology" (typescript)
+Folder 56: "Recent Tendencies of German Psychology" (handwritten)
+Folder 57: "Relations Between Dissociation and Repression" (typescript)
+Folder 58: "Religion and the Sciences of Life" (reprint),	1932
+Folder 59: "The 'Reverse Picture' in Telepathy" (typescript)
+Folder 60: "Review of Max Eastman's Enjoyment of Laughter" (typescript)
+Folder 61: "The Rival Schools of Psychology" (typescript)
+Folder 62: "The Role of Experiment in Psychology" (handwritten)
+Folder 63: "Scope and Method of Social Psychology" (handwritten)
+Folder 64: "Should All Taboos Be Abolished?" (typescript)
+Folder 65: "Some New Observations in Support of Thomas Young's Theory .	. ." (reprint)
+Folder 66: "A Theory of Muscular Contraction" (reprint)
+
+### Box 6, 
+Folder 67-71: Unidentified manuscripts (5 folders)
+Folder 72-74: Notebooks (3 folders)
+
+### Box 7, 
+Folder 75: Bibliographies,	1939-1943
+Folder 76: Publisher Information,	1932, undated
+Folder 77: Reviews of McDougall's publications
+
+## Research
 
 Duke University Experiments
 
 These experiments were McDougall's Lamarckian research with rats.
 
-Folder 78
+Folder 78: Volume I,	September 1928-May 1930
+Folder 79: Volume II,	December 1929-February 1932
+Folder 80: Volume III,	February 1932-February 1933
+Folder 81: Volume IV,	circa January 1934
+Folder 82: Volume V,	circa November 1935
 
-Volume I,	September 1928-May 1930
-Folder 79
+### Box 8, 
+Folder 83: Unnumbered Volume,	1936
+Folder 84: Correspondence,	1937-1938
+Folder 85: F. Kenneth Girdlestone notebook on parapsychology,	circa 1916
 
-Volume II,	December 1929-February 1932
-Folder 80
 
-Volume III,	February 1932-February 1933
-Folder 81
+## Notebooks
 
-Volume IV,	circa January 1934
-Folder 82
-
-Volume V,	circa November 1935
-Box 8, Folder 83
-
-Unnumbered Volume,	1936
-Folder 84
-
-Correspondence,	1937-1938
-Folder 85
-
-F. Kenneth Girdlestone notebook on parapsychology,	circa 1916
-
-Notebooks
-
-Folder 86
-
-circa 1924
-Folder 87
-
-September 1927-September 1928
-Folder 88
-
-Undated
-Folder 89
-
-Notes on Paralysis in Fowls, undated
+Folder 86: circa 1924
+Folder 87: September 1927-September 1928
+Folder 88: Undated
+Folder 89: Notes on Paralysis in Fowls, undated
 
 Photo Album,	circa 1892-1900--Located in	Oversized Materials, Box 15
 
 Photo Album,	"Sarawak" ,	circa 1900--Located in	Oversized Materials, Box 15
 
-Teaching
+## Teaching
 
-Folder 90
+Folder 90: Class Notes and Syllabus for Social Psychology, undated
 
-Class Notes and Syllabus for Social Psychology, undated
-
-Psychology Department
+## Psychology Department
 
 The Psychology Department subseries refers to the Duke University Department of	Psychology.
 
@@ -358,7 +196,7 @@ Folder 107
 
 Tributes to McDougall,	1938-1978
 
-Family,	1901-1978
+## Family,	1901-1978
 
 The Family series contains correspondence, notebooks, photographs, clippings,	writings, research and education materials, diaries, drawings, and other materials. The family kept	notebooks in which observations on the children's development were recorded, and included in this	series is a notebook for each child except for Kenneth. A significant number of family photographs	are also included in this series, and have been sorted according to subject.
 
