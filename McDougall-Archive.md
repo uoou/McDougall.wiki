@@ -1,7 +1,7 @@
 [The McDougall archive](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en) is housed at Duke Univesity, NC.
 
 ### Collection Overveiw
-The William McDougall Papers date from 1892 to 1982,but most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. 
+The William McDougall Papers date from 1892 to 1982, but most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. 
 
 The **correspondence** is arranged **chronologically**, and includes correspondence with a number of important psychologists and social sciences researchers. A **card file** of correspondents and subjects has been made, and is available at the Duke University Archives.
 
