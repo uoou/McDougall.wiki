@@ -109,5 +109,7 @@ Researchers must register and agree to copyright and privacy laws before using t
 Copyright for Official University records is held by Duke University; all other copyright is retained by the authors of items in these papers, or their descendants, as stipulated by United States copyright law.
 
 ### Preferred Citation: 
-[Identification of item], William McDougall Papers, University Archives, Duke University.
-Source of Acquisition: The William McDougall Papers was received by the University Archives as a gift in 1949 (A48-589), 1950 (A48-789), 1956 (A48-2339), 1967 (A67-80, A67-326), 1979 (A79-32), 1980 (A80-61, A80-80), 1985 (A85-76), 1986 (A86-31), 1990 (A90-53), and 1991 (A91-122).
+[Identification of item], William McDougall Papers, University Archives, Duke University.  
+
+### Source of Acquisition:   
+The William McDougall Papers was received by the University Archives as a gift in 1949 (A48-589), 1950 (A48-789), 1956 (A48-2339), 1967 (A67-80, A67-326), 1979 (A79-32), 1980 (A80-61, A80-80), 1985 (A85-76), 1986 (A86-31), 1990 (A90-53), and 1991 (A91-122).
