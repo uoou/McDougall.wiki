@@ -84,10 +84,10 @@ These experiments were McDougall's Lamarckian research with rats: Folders 78-82:
 
 
 **Notebooks**
-Folder 86: circa 1924 ---> **perhaps of interest**
-Folder 87: September 1927-September 1928
-Folder 88: Undated
-Folder 89: Notes on Paralysis in Fowls, undated
+Folder 86: circa 1924  
+Folder 87: September 1927-September 1928  
+Folder 88: Undated  
+Folder 89: Notes on Paralysis in Fowls, undated  
 
 Photo Album,	circa 1892-1900--Located in	Oversized Materials, Box 15
 
