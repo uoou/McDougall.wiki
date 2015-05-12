@@ -35,7 +35,7 @@ Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938
 Folder 30: Notes on "The Group Mind" (typescript)  
 Folder 31: "Health and Continual Youth" (handwritten and	typescript)
 
-**Box 4,** 
+**Box 4,**   
 Folder 32: "Health and Continual Youth" (handwritten)  
 Folder 33: "Health and Continual Youth" (handwritten)  
 Folder 34: "How Sambo Was Trained" (typescript)  
