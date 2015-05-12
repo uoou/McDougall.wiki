@@ -5,7 +5,7 @@ The William McDougall Papers date from 1892 to 1982, and contain McDougall's own
 
 Of particular note is his **correspondence** with other scholars in the fields of psychology and the social sciences. **A card file which indexes** these correspondents is available with the collection. 
 
-McDougall's notes from his Lamarckian	experiments on rats can also be found here, as can photograph albums from his anthropological	travels in the late 1890s. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
+McDougall's notes from his Lamarckian	experiments on rats can also be found here, as **can photograph albums from his anthropological	travels in the late 1890s**. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
 
 ## Detailed description of the collection
 
