@@ -1,4 +1,4 @@
-## **The McDougall archive** is housed at [Duke Univesity](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en), NC.
+## [The McDougall archive](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en) is housed at Duke Univesity, NC.
 
 ## Collection Overveiw
 The William McDougall Papers date from 1892 to 1982, and contain McDougall's own papers as	well as those of his family and other researchers. The collection is organized into three series.	The first series,	Professional, includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. 
