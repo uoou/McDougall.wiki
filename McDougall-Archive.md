@@ -78,10 +78,6 @@ Folder 66: "A Theory of Muscular Contraction" (reprint)
 Folder 67-71: Unidentified manuscripts (5 folders)  
 Folder 72-74: Notebooks (3 folders)
 
-**Box 7**, 
-Folder 75: Bibliographies,	1939-1943
-Folder 76: Publisher Information,	1932, undated
-Folder 77: Reviews of McDougall's publications
 
 **Duke University Experiments**
 
