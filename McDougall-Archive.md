@@ -2,15 +2,7 @@
 
 The William McDougall Papers, 1892-1982, includes correspondence, writing, research, teaching materials, clippings, notebooks, photographs, diaries, drawings, and tributes. Most of the materials date from the time of McDougall's tenure at Duke University. Major subjects include Lamarckian experiments conducted by McDougall, the McDougall family (and sons Kenneth and Angus in particular), the study of parapsychology, the Parapsychology Laboratory at Duke University, the Psychology Department at Duke University, and anthropological studies in Borneo and the Torres Strait.
 
-## Access Restrictions: 
-Researchers must register and agree to copyright and privacy laws before using this collection. No restrictions.
 
-## Use Restrictions: 
-Copyright for Official University records is held by Duke University; all other copyright is retained by the authors of items in these papers, or their descendants, as stipulated by United States copyright law.
-
-## Preferred Citation: 
-[Identification of item], William McDougall Papers, University Archives, Duke University.
-Source of Acquisition: The William McDougall Papers was received by the University Archives as a gift in 1949 (A48-589), 1950 (A48-789), 1956 (A48-2339), 1967 (A67-80, A67-326), 1979 (A79-32), 1980 (A80-61, A80-80), 1985 (A85-76), 1986 (A86-31), 1990 (A90-53), and 1991 (A91-122).
 
 ## Collection Overveiw
 The William McDougall Papers date from 1892 to 1982, and contain McDougall's own papers as	well as those of his family and other researchers. The collection is organized into three series.	The first series,	Professional, includes correspondence, writing, research, teaching	materials, clippings, and tributes. Most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. Of particular note is his correspondence	with other scholars in the fields of psychology and the social sciences. A card file which indexes	these correspondents is available with the collection. McDougall's notes from his Lamarckian	experiments on rats can also be found here, as can photograph albums from his anthropological	travels in the late 1890s. The	Family series contains correspondence, notebooks, photographs,	clippings, writings, research and education materials, diaries, drawings, and other materials. Many	materials belonging to two of McDougall's sons, Kenneth and Angus, are filed here. The third	series,	Other Researchers, contains writings and correspondence written by	other researchers about McDougall or about McDougall's influence on psychology. These materials	were not directly related to or owned by McDougall; most were generated after his death.
@@ -584,3 +576,13 @@ Lamarckian Experiments notebooks
 November 1940
 
 Undated
+
+## Access Restrictions: 
+Researchers must register and agree to copyright and privacy laws before using this collection. No restrictions.
+
+## Use Restrictions: 
+Copyright for Official University records is held by Duke University; all other copyright is retained by the authors of items in these papers, or their descendants, as stipulated by United States copyright law.
+
+## Preferred Citation: 
+[Identification of item], William McDougall Papers, University Archives, Duke University.
+Source of Acquisition: The William McDougall Papers was received by the University Archives as a gift in 1949 (A48-589), 1950 (A48-789), 1956 (A48-2339), 1967 (A67-80, A67-326), 1979 (A79-32), 1980 (A80-61, A80-80), 1985 (A85-76), 1986 (A86-31), 1990 (A90-53), and 1991 (A91-122).
