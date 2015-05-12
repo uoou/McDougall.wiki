@@ -26,7 +26,7 @@ Folders 9-17: 1936-1938
 **Box 3: Writings**  
 Folder 18: "Anthropology and History" (typescript) --> printed copy [here](http://babel.hathitrust.org/cgi/pt?id=uc1.b4831589;view=1up;seq=5)  
 Folder 19-23: "The British in the Far East" (typescript);   
-"The Conduct of Life" (handwritten)    
+"The Conduct of Life" (handwritten)    ---> book published in 1944
 Folder 24:Envelope with notes  
 Folder 25:"Cutaneous Sensations" (reprint)  
 Folder 26:"Duke University Institute for Child Study" (typescript)  
