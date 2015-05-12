@@ -17,35 +17,24 @@ The research materials contains a number of notebooks kept by McDougall as he co
 
 The teaching materials are mainly from the 1930s and relate to Duke University. The clippings and tribute materials provide information on McDougall's influence on his contemporaries, as well as his legacy.
 
-### Box 1: Correspondence
+**Box 1: Correspondence**
 **Folder 1: 1920-1930**  
 Folders 2-8: 1931-1935
 
-### Box 2, 
-Folder 9:January 1936-May 1936
-Folder 10:July 1936-October 1936
-Folder 11:November 1936-December 1936
-Folder 12:January 1937
-Folder 13:February 1937-March 1937
-Folder 14:August 1937-November 1937
-Folder 15:December 1937-January 1938
-Folder 16:February 1938-June 1938
-Folder 17:July 1938-November 1938, undated
+**Box 2: Correspondence**
+Folders 9-17: 1936-1938
 
-### Box 3: Writings
-Folder 18: "Anthropology and History" (typescript)
-Folder 19: "The British in the Far East" (typescript); "The Conduct of Life" (handwritten)
-Folder 20: Pages 1-150
-Folder 21:Pages 151-300
-Folder 22:Pages 301-460
-Folder 23:Appendix
-Folder 24:Envelope with notes
-Folder 25:"Cutaneous Sensations" (reprint)
-Folder 26:"Duke University Institute for Child Study" (typescript)
-Folder 27:"The Energies of Men" (second revision),	1932
-Folder 28:"Family Allowances, Birth Control, and Eugenics" (handwritten and typescript)
-Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938
-Folder 30: Notes on "The Group Mind" (typescript)
+
+**Box 3: Writings**
+Folder 18: "Anthropology and History" (typescript)  
+Folder 19-23: "The British in the Far East" (typescript); "The Conduct of Life" (handwritten)  
+Folder 24:Envelope with notes  
+Folder 25:"Cutaneous Sensations" (reprint)  
+Folder 26:"Duke University Institute for Child Study" (typescript)  
+Folder 27:"The Energies of Men" (second revision),	1932  
+Folder 28:"Family Allowances, Birth Control, and Eugenics" (handwritten and typescript)  
+Folder 29: "Fourth Report on a Lamarckian Experiment" (reprint),	January 1938  
+Folder 30: Notes on "The Group Mind" (typescript)  
 Folder 31: "Health and Continual Youth" (handwritten and	typescript)
 
 ### Box 4, 
