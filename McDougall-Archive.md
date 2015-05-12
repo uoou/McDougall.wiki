@@ -1,4 +1,4 @@
-**The McDougall archive** is housed at Duke Univesity, NC.
+## **The McDougall archive** is housed at Duke Univesity, NC.
 
 The William McDougall Papers, 1892-1982, includes correspondence, writing, research, teaching materials, clippings, notebooks, photographs, diaries, drawings, and tributes. Most of the materials date from the time of McDougall's tenure at Duke University. Major subjects include Lamarckian experiments conducted by McDougall, the McDougall family (and sons Kenneth and Angus in particular), the study of parapsychology, the Parapsychology Laboratory at Duke University, the Psychology Department at Duke University, and anthropological studies in Borneo and the Torres Strait.
 
