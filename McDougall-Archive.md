@@ -79,24 +79,12 @@ Folder 67-71: Unidentified manuscripts (5 folders)
 Folder 72-74: Notebooks (3 folders)
 
 
-**Duke University Experiments**
-
-These experiments were McDougall's Lamarckian research with rats.
-
-Folder 78: Volume I,	September 1928-May 1930
-Folder 79: Volume II,	December 1929-February 1932
-Folder 80: Volume III,	February 1932-February 1933
-Folder 81: Volume IV,	circa January 1934
-Folder 82: Volume V,	circa November 1935
-
-**Box 8, **
-Folder 83: Unnumbered Volume,	1936
-Folder 84: Correspondence,	1937-1938
-Folder 85: F. Kenneth Girdlestone notebook on parapsychology,	circa 1916
+**Duke University Experiments**  
+These experiments were McDougall's Lamarckian research with rats: Folders 78-82: Volumes I-V, 1928-1935
 
 
 **Notebooks**
-Folder 86: circa 1924
+Folder 86: circa 1924 ---> **perhaps of interest**
 Folder 87: September 1927-September 1928
 Folder 88: Undated
 Folder 89: Notes on Paralysis in Fowls, undated
