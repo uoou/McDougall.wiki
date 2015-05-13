@@ -5,9 +5,10 @@ We need to consult _William McDougall, a Bibliography Together with a Brief Outl
 
 1905: _Physiological Psychology_  
 1906: 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
-1905: _Physiological Psychology_  
+1908: 'The state of the brain during hypnosis', _Brain_ 31  
 1908: _An Introduction to Social Psychology_  
 1910: 'Instinct and Intelligence' (symposium), _Brit. Jrnl. Psych._  
+1911: _Encyc. Brit_, Art. 'hallucination', 'hypnotism', 'subliminal self', 'suggestion', 'trance'  
 1911: _Body and Mind: History and Defense of Animism_  
 1912: _Psychology_ (Home Uni. Library)  
 1912: _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
