@@ -2,12 +2,14 @@ _Help me complete this..._
 
 
 1905:_Physiological Psychology _  
+1905: _Physiological Psychology_  
 1908:_An Introduction to Social Psychology_  
 1910: 'Instinct and Intelligence' (contribution to symposium), _British Journal of Psychology_  
+1912: _The Pagan Tribes of Borneo_ (Two volumes, with Charles Hose)  
 1920:_The Group Mind_    
 1920: 'History and Anthropology' (Oxford Boyle lecture)  
-1921: 'Is America safe for Democracy' [a continuation of Boyle lecture]
-1921: 'Use & Abuse of Instinct in Social Psychology', _Journal of Abnormal Psychology_
+1921: 'Is America safe for Democracy' [a continuation of Boyle lecture]  
+1921: 'Use & Abuse of Instinct in Social Psychology', _Journal of Abnormal Psychology_  
 1923:_Outline of Psychology_   
 1927:_Character and the Conduct of Life_   
 1911_Body and Mind: History and Defense of Animism_    
