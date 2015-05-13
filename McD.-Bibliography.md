@@ -3,8 +3,8 @@ _Help me complete this..._
 Note: _William McDougall, a Bibliography Together with a Brief Outline of His Life_, edited by R. A. Lewin, Durham: Duke University Press, 1943._
 
 
-1905: _Physiological Psychology_  
-1906: 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
+[1905](https://archive.org/details/physiologicalpsy00mcdoiala): _Physiological Psychology_  
+[1906](https://archive.org/details/lecturesonmethod00strorich): 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
 [1907](https://archive.org/details/sociologicalpap00socigoog): 'A Practicable Eugenic Suggestion', _Sociological Papers_ III, pp. 55-104  
 1908: 'The state of the brain during hypnosis', _Brain_ 31  
 1908: _An Introduction to Social Psychology_  
