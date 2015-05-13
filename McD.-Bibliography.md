@@ -19,6 +19,7 @@ We need to consult _William McDougall, a Bibliography Together with a Brief Outl
 1927: _Janus: the conquest of war_  
 1927: _Character and the Conduct of Life_       
 1929: _Modern Materialism and Emergent Evolution_   
+1930: 'Autobiography'. V. 1, pp. 191–223 in _A history of Psychology in Autobiography_  
 1932: _Energies of Men_   
 1938: _The Riddle of Life_  
 1948?: _Outline of Abnormal Psychology_   
