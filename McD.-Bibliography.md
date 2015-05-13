@@ -15,9 +15,11 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 1912: _Psychology_ (Home Uni. Library)  
 1912: _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
 1914: 'Psychology in the service of eugenics', _Eugenics Review_ 5, pp.295-308  
+1920: 'Revival of emotional memories...' (with Brown & Myers)_Brit. Jrnl. Med. Psych._ 1, 16-33  
 1920: _The Group Mind_    
 1920: 'History and Anthropology' (Oxford Boyle lecture)  
 1921: 'Is America safe for Democracy' [develops Boyle lect.]  
+1921: _National Welfare & National Decay_  
 1921: 'Use & Abuse of Instinct in Social Psychology', _Jrnl Abnormal Psych._  
 1923: _Outline of Psychology_   
 1927: _Janus: the conquest of war_  
