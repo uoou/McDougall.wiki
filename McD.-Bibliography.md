@@ -2,15 +2,16 @@ _Help me complete this..._
 
 ## Books  
 
-_Physiological Psychology _(1905)  
-_An Introduction to Social Psychology_ (1908)  
-_The Group Mind_ (1920, reprinted 1973)  
-_Outline of Psychology_ (1923)  
-_Character and the Conduct of Life_ (1927)  
+1905:_Physiological Psychology _  
+1908:_An Introduction to Social Psychology_   
+1920:_The Group Mind_    
+1923:_Outline of Psychology_   
+1927:_Character and the Conduct of Life_   
 _Body and Mind  _
 __Outline of Abnormal Psychology _ _
-_Modern Materialism and Emergent Evolution_ (1929)  
-_Energies of Men_ (1932)  
-_The Riddle of Life_ (1938)
+1929:_Modern Materialism and Emergent Evolution_   
+1932:_Energies of Men_   
+1938_The Riddle of Life_ 
 
 ## Articles  
+'History and Anthropology' (Oxford Boyle lecture) 1920
