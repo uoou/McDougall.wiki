@@ -10,7 +10,7 @@ _Help me complete this..._
 1912: _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
 1920: _The Group Mind_    
 1920: 'History and Anthropology' (Oxford Boyle lecture)  
-1921: 'Is America safe for Democracy' [a continuation of Boyle lecture]  
+1921: 'Is America safe for Democracy' [develops Boyle lect.]  
 1921: 'Use & Abuse of Instinct in Social Psychology', _Jrnl Abnormal Psych._  
 1923: _Outline of Psychology_   
 1927: _Janus: the conquest of war_  
