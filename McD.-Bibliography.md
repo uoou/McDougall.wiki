@@ -20,7 +20,7 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 [1920](http://babel.hathitrust.org/cgi/pt?id=uc1.b4831589;view=1up;seq=1): 'History and Anthropology' (Oxford Boyle lecture)  
 **1920 -- Harvard**  
 [1921](https://archive.org/details/cu31924029751736): 'Is America safe for Democracy' [develops Boyle lect.]  
-[1921](https://archive.org/details/nationalwelfaren00mcdouoft): _National Welfare & National Decay_  
+[1921](https://archive.org/details/nationalwelfaren00mcdouoft): _National Welfare & National Decay_  (I think this anotehr version of 'Is America safe...')
 1921: 'Use & Abuse of Instinct in Social Psychology', _Jrnl Abnormal Psych._  
 [1923](https://archive.org/details/outlineofpsychol032245mbp): _Outline of Psychology_   
 **1927 -- Duke**  
