@@ -2,7 +2,7 @@ _Help me complete this..._
 
 Note: _William McDougall, a Bibliography Together with a Brief Outline of His Life_, edited by R. A. Lewin, Durham: Duke University Press, 1943.
 
-
+**1904 - Oxford**  
 [1905](https://archive.org/details/physiologicalpsy00mcdoiala): _Physiological Psychology_  
 [1906](https://archive.org/details/lecturesonmethod00strorich): 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
 [1907](https://archive.org/details/sociologicalpap00socigoog): 'A Practicable Eugenic Suggestion', _Sociological Papers_ III, pp. 55-104  
@@ -15,6 +15,7 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 [1912](https://archive.org/details/psychologystudyo00mcdoiala): _Psychology_ (Home Uni. Library)  
 [1912a](https://archive.org/details/pagantribesofbor1hose), [1912b](https://archive.org/details/pagantribesofbor02hoseuoft): _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
 1914: 'Psychology in the service of eugenics', _Eugenics Review_ 5, pp.295-308  
+**1920 -- Harvard  **
 1920: 'Revival of emotional memories...' (with Brown & Myers)_ Brit. Jrnl. Med. Psych._ 1, 16-33  
 [1920](https://archive.org/details/groupmindsketcho00mcdorich): _The Group Mind_    
 [1920](http://babel.hathitrust.org/cgi/pt?id=uc1.b4831589;view=1up;seq=1): 'History and Anthropology' (Oxford Boyle lecture)  
@@ -22,6 +23,7 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 [1921](https://archive.org/details/nationalwelfaren00mcdouoft): _National Welfare & National Decay_  
 1921: 'Use & Abuse of Instinct in Social Psychology', _Jrnl Abnormal Psych._  
 [1923](https://archive.org/details/outlineofpsychol032245mbp): _Outline of Psychology_   
+**1927 -- Duke**  
 [1927](https://archive.org/details/janusconquestofw00mcdouoft): _Janus: the conquest of war_  
 1927: _Character and the Conduct of Life_       
 1929: _Modern Materialism and Emergent Evolution_   
