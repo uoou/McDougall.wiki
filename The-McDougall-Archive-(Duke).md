@@ -1,5 +1,7 @@
 [The McDougall archive](http://duke.summon.serialssolutions.com/advanced#!/search?ho=t&fvf=ContentType,Archival%20Material,f&q=(AuthorCombined:(William%20McDougall))&l=en) is housed at Duke Univesity, NC.
 
+_In early June, Bradley Hammer, who lives in NC, will pay a visit to the archive. Before then we need to have worked through the list below so that we can direct him to this or that box with this or that query in mind._
+
 ### Collection Overveiw
 The William McDougall Papers date from 1892 to 1982, but most of the materials date from the late 1920s to the late	1930s, the time of McDougall's tenure at Duke University. 
 
