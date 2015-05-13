@@ -1,6 +1,6 @@
 _Help me complete this..._
 
-Note: _William McDougall, a Bibliography Together with a Brief Outline of His Life_, edited by R. A. Lewin, Durham: Duke University Press, 1943._
+Note: _William McDougall, a Bibliography Together with a Brief Outline of His Life_, edited by R. A. Lewin, Durham: Duke University Press, 1943.
 
 
 [1905](https://archive.org/details/physiologicalpsy00mcdoiala): _Physiological Psychology_  
