@@ -1,4 +1,6 @@
 
+_This was copied and pasted from the Duke archive page. It is really crap and we should gradually but systematically rewrite it..._
+
 William McDougall, a noted psychologist, was born in Lancashire, England, in 1871. He was	educated at the University of Manchester (1886-1890); St. John's College, Cambridge (M.B., 1894),	St. Thomas Hospital in London; and at Oxford (M.A., 1908). He also studied at Gottingen and	received the D.Sc. from the University of Manchester in 1919.
 
 In about 1898, McDougall participated in an anthropological expedition to Borneo and the	Torres Strait. Unsatisfied with anthropology [sic], he turned back to psychology and taught at University	College, London, from 1900 to 1904. From 1904 to 1920, McDougall served as a Wilde reader in mental	philosophy at Oxford University. During World War I, he also served as a major in the Royal Army	Medical Corps. In 1920 he became a professor of psychology at Harvard. In 1927, he came to Duke	University as a professor and chair of the new Department of Psychology, a position he held until	his death in 1938. McDougall was also one of the organizers of the British Psychological Society;	he was for a time president of the British Society for Psychical Research; and in 1912 became a	Fellow of the Royal Society of London.
