@@ -13,7 +13,7 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 1911: _Encyc. Brit_, Art. 'hallucination', 'hypnotism', 'subliminal self', 'suggestion', 'trance'  
 [1911](https://archive.org/details/bodymindhistorya1911mcdo): _Body and Mind: History and Defense of Animism_  
 [1912](https://archive.org/details/psychologystudyo00mcdoiala): _Psychology_ (Home Uni. Library)  
-[1912a](https://archive.org/details/pagantribesofbor1hose), [1912b](https://archive.org/details/pagantribesofbor02hoseuoft): _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
+[1912a](https://archive.org/details/pagantribesofbor1hose), [1912b](https://archive.org/details/pagantribesofbor02hoseuoft): _The Pagan Tribes of Borneo_ (2 volumes, with Charles Hose)  
 1914: 'Psychology in the service of eugenics', _Eugenics Review_ 5, pp.295-308  
 1920: 'Revival of emotional memories...' (+ Brown & Myers) _Brit. Jrnl. Med. Psych._ 1, 16-33  
 [1920](https://archive.org/details/groupmindsketcho00mcdorich): _The Group Mind_    
