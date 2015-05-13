@@ -5,6 +5,7 @@ We need to consult _William McDougall, a Bibliography Together with a Brief Outl
 
 1905: _Physiological Psychology_  
 1906: 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
+1907: 'A Practicable Eugenic Suggestion', _Sociological Papers_ III, pp. 55-104  
 1908: 'The state of the brain during hypnosis', _Brain_ 31  
 1908: _An Introduction to Social Psychology_  
 1910: 'Instinct and Intelligence' (symposium), _Brit. Jrnl. Psych._  
