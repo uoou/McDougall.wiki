@@ -6,6 +6,7 @@ _Help me complete this..._
 1905: _Physiological Psychology_  
 1908: _An Introduction to Social Psychology_  
 1910: 'Instinct and Intelligence' (symposium), _Brit. Jrnl. Psych._  
+1911: _Body and Mind: History and Defense of Animism_  
 1912: _Psychology_ (Home Uni. Library)  
 1912: _The Pagan Tribes of Borneo_ (2volumes, with Charles Hose)  
 1920: _The Group Mind_    
@@ -14,8 +15,7 @@ _Help me complete this..._
 1921: 'Use & Abuse of Instinct in Social Psychology', _Jrnl Abnormal Psych._  
 1923: _Outline of Psychology_   
 1927: _Janus: the conquest of war_  
-1927: _Character and the Conduct of Life_   
-1911: _Body and Mind: History and Defense of Animism_    
+1927: _Character and the Conduct of Life_       
 1929: _Modern Materialism and Emergent Evolution_   
 1932: _Energies of Men_   
 1938: _The Riddle of Life_  
