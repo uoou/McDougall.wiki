@@ -2,7 +2,7 @@ _Help me complete this..._
 
 
 1905: _Physiological Psychology_  
-1906: 'Psycho-Physical Method', in _Lectures on the Method of Science_ (ed. Strong)  
+1906: 'Psycho-Physical Method', in _The Method of Science_ (ed. Strong)  
 1905: _Physiological Psychology_  
 1908: _An Introduction to Social Psychology_  
 1910: 'Instinct and Intelligence' (symposium), _Brit. Jrnl. Psych._  
@@ -19,7 +19,7 @@ _Help me complete this..._
 1929: _Modern Materialism and Emergent Evolution_   
 1932: _Energies of Men_   
 1938: _The Riddle of Life_  
-1948?: _Outline of Abnormal Psychology _   
+1948?: _Outline of Abnormal Psychology_   
 
  
 
