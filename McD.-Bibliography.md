@@ -8,6 +8,7 @@ Note: _William McDougall, a Bibliography Together with a Brief Outline of His Li
 1907: 'A Practicable Eugenic Suggestion', _Sociological Papers_ III, pp. 55-104  
 1908: 'The state of the brain during hypnosis', _Brain_ 31  
 1908: _An Introduction to Social Psychology_  
+1908: 'An investigation of the colour sense of two infants', _Brit. Jrnl. Psych._   
 1910: 'Instinct and Intelligence' (symposium), _Brit. Jrnl. Psych._  
 1911: _Encyc. Brit_, Art. 'hallucination', 'hypnotism', 'subliminal self', 'suggestion', 'trance'  
 1911: _Body and Mind: History and Defense of Animism_  
