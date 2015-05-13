@@ -1,7 +1,7 @@
 _Help me complete this..._
 
 
-1905: _Physiological Psychology _  
+1905: _Physiological Psychology_  
 1906: 'Psycho-Physical Method', in _Lectures on the Method of Science_ (ed. Strong)  
 1905: _Physiological Psychology_  
 1908: _An Introduction to Social Psychology_  
