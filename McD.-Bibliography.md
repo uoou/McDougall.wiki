@@ -2,15 +2,15 @@ _Help me complete this..._
 
 ## Books  
 
-Physiological Psychology (1905)  
-An Introduction to Social Psychology (1908)  
-The Group Mind (1920, reprinted 1973)  
-Outline of Psychology (1923)  
-Character and the Conduct of Life (1927)  
-Body and Mind  
-Outline of Abnormal Psychology  
-Modern Materialism and Emergent Evolution (1929)  
-Energies of Men (1932)  
-The Riddle of Life (1938)
+_Physiological Psychology _(1905)  
+_An Introduction to Social Psychology_ (1908)  
+_The Group Mind_ (1920, reprinted 1973)  
+_Outline of Psychology_ (1923)  
+_Character and the Conduct of Life_ (1927)  
+_Body and Mind  _
+__Outline of Abnormal Psychology _ _
+_Modern Materialism and Emergent Evolution_ (1929)  
+_Energies of Men_ (1932)  
+_The Riddle of Life_ (1938)
 
 ## Articles  
